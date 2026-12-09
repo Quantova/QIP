@@ -15,7 +15,7 @@ QIP stands for Quantova Improvement Proposal. A QIP is a design document that de
 
 QIPs are maintained as text files in this versioned repository, so their revision history is the historical record of each proposal.
 
-Quantova is currently on testnet, ahead of a mainnet launch, and it is at a pre audit stage with external audits still ahead. During this phase the protocol is deliberately stable, and there are few accepted changes. This repository therefore serves primarily as the public roadmap, see [ROADMAP.md](ROADMAP.md), and as the home for proposals that mature toward mainnet. The QIP process below is the framework these proposals will follow as the network grows.
+Quantova is on mainnet and it is at a pre audit stage with external audits still ahead. During this phase the protocol is deliberately stable, and there are few accepted changes. This repository therefore serves primarily as the public roadmap, see [ROADMAP.md](ROADMAP.md), and as the home for proposals that mature toward mainnet. The QIP process below is the framework these proposals will follow as the network grows.
 
 ## QIP types
 

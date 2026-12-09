@@ -2,7 +2,7 @@
 
 This repository tracks proposed and adopted changes to the Quantova protocol in the form of Quantova Improvement Proposals, and it hosts the public [roadmap](ROADMAP.md).
 
-Quantova is a post quantum Layer 1 blockchain. The network is currently on testnet, ahead of a mainnet launch, and has not yet completed external security audit. The core architecture is already built, so the standards that define the protocol are documented here as the network matures toward mainnet.
+Quantova is a post quantum Layer 1 blockchain. The network is on mainnet and has not yet completed external security audit. The core architecture is already built, so the standards that define the protocol are documented here as the network matures.
 
 ## Start here
 
@@ -35,7 +35,7 @@ Interfaces and standards
 ```
 .
 ├── README.md          The overview you are reading
-├── ROADMAP.md         Public roadmap from testnet toward mainnet
+├── ROADMAP.md         Public roadmap for the Quantova network
 ├── qip-1.md           QIP purpose and guidelines, Meta, Living
 ├── qip-2.md           QORUS consensus, Core, Final
 ├── qip-3.md           Accounts and addresses, Core, Final
@@ -58,7 +58,7 @@ Consensus is QORUS. A committee is sampled each round to attest to the proposed 
 
 Cryptography is Q-Crypto, Quantova's implementation of the NIST post quantum standards, with ML-DSA-65 under FIPS 204 for signatures, ML-KEM-768 under FIPS 203 for key exchange, SLH-DSA under FIPS 205, SHA-3 with SHAKE under FIPS 202, and ChaCha20-Poly1305 for the transport channel.
 
-Addresses are Q1 bech32m. The asset is QTOV and its base unit is the Quon, where one QTOV is one million Quon. The testnet asset is TQTOV.
+Addresses are Q1 bech32m. The asset is QTOV and its base unit is the Quon, where one QTOV is one million Quon. The developer asset is TQTOV.
 
 The gateway is an HTTP POST to /v1/<method> with a flat JSON body. The client SDK is the QCore family, QCore.rs the Rust core, QCore.js published on npm as @quantovainc/qcore, and QCore.py. The terminal client is qtv in the quantova-cli repository.
 
@@ -74,7 +74,7 @@ Website https://quantova.org
 
 ## Security
 
-The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is on mainnet.
 
 ## License
 

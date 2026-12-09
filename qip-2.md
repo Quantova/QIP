@@ -40,11 +40,11 @@ QORUS is the network's consensus from genesis, so there is no earlier deployment
 
 ## Security Considerations
 
-QORUS keeps the full consensus path post quantum. Committee selection, voting, and finality are built on post quantum primitives. The safety of finality rests on the committee vote threshold, so the network reaches agreement while a dishonest minority of the committee cannot meet the threshold. Quantova is on testnet, and external audits of the protocol and its cryptography are still ahead. This document describes the design and its intended properties.
+QORUS keeps the full consensus path post quantum. Committee selection, voting, and finality are built on post quantum primitives. The safety of finality rests on the committee vote threshold, so the network reaches agreement while a dishonest minority of the committee cannot meet the threshold. Quantova is on mainnet, and external audits of the protocol and its cryptography are still ahead. This document describes the design and its intended properties.
 
 ## Test Cases and Reference Implementation
 
-The QORUS implementation runs on the public testnet. Reference behavior and test vectors are tracked with the protocol implementation.
+The QORUS implementation runs on the public mainnet. Reference behavior and test vectors are tracked with the protocol implementation.
 
 ## Copyright
 

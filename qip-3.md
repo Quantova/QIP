@@ -58,11 +58,11 @@ This account and address model is the network model from genesis, so there is no
 
 ## Security Considerations
 
-Account authority rests on ML-DSA-65, so an account is guarded by a post quantum signature and carries no classical public key assumption. The address binds the scheme and the public key through SHA3-256, so an address names exactly one key under one scheme. The per account seed is the sole secret held in memory, is wiped when the account is dropped, and never appears in Debug output. Because the address is a hash of the public key, the chain cannot verify a signature until the key is registered, and the has_key field records that state. The address floor and the bech32m checksum reject truncated or malformed addresses before they reach the account layer. Quantova is on testnet, and external audits of the account model and its cryptography are still ahead. This document describes the design and its intended properties.
+Account authority rests on ML-DSA-65, so an account is guarded by a post quantum signature and carries no classical public key assumption. The address binds the scheme and the public key through SHA3-256, so an address names exactly one key under one scheme. The per account seed is the sole secret held in memory, is wiped when the account is dropped, and never appears in Debug output. Because the address is a hash of the public key, the chain cannot verify a signature until the key is registered, and the has_key field records that state. The address floor and the bech32m checksum reject truncated or malformed addresses before they reach the account layer. Quantova is on mainnet, and external audits of the account model and its cryptography are still ahead. This document describes the design and its intended properties.
 
 ## Test Cases and Reference Implementation
 
-The account and address code runs on the public testnet. The qtv-account crate holds derivation, the scheme identifiers, and address formation, qtv-idfmt holds the bech32m identifier format and the address floor, and the QCore.rs client library holds the account record, the derivation helpers, and the key registration flow, each with its tests. Reference behavior and test vectors are tracked with the implementation.
+The account and address code runs on the public mainnet. The qtv-account crate holds derivation, the scheme identifiers, and address formation, qtv-idfmt holds the bech32m identifier format and the address floor, and the QCore.rs client library holds the account record, the derivation helpers, and the key registration flow, each with its tests. Reference behavior and test vectors are tracked with the implementation.
 
 ## Copyright
 

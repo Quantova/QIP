@@ -1,14 +1,14 @@
 # Quantova Roadmap
 
-This roadmap describes where Quantova is today and the path to mainnet. It is intentionally high level. Quantova is currently on testnet, and the protocol is deliberately stable as it matures for mainnet. There are few accepted improvement proposals at this stage by design, because the core architecture is already built. As the network matures and the community grows, this roadmap and the [QIP process](qip-1.md) will track the changes that follow.
+This roadmap describes where Quantova is today and the path ahead. It is intentionally high level. Quantova is on mainnet, and the protocol is deliberately stable as it matures. There are few accepted improvement proposals at this stage by design, because the core architecture is already built. As the network matures and the community grows, this roadmap and the [QIP process](qip-1.md) will track the changes that follow.
 
 Dates are directional, not commitments. Sequencing matters more than calendar precision.
 
 ## Where we are today
 
-The public Quantova testnet runs the same post quantum runtime, QORUS consensus, QVM, and HTTP gateway that the planned mainnet will run, distributed with the free TQTOV testnet asset.
+The public Quantova mainnet runs the post quantum runtime, QORUS consensus, QVM, and HTTP gateway, with native QTOV and the free developer asset TQTOV available to builders.
 
-What is live on testnet today.
+What is live today.
 
 Post quantum cryptography across the stack, with keys, signatures, and hashing built on the NIST post quantum standards. Signatures use ML-DSA-65, key exchange uses ML-KEM-768, SLH-DSA is available, hashing uses SHA-3 and SHAKE, and the transport channel uses ChaCha20-Poly1305.
 
@@ -18,9 +18,9 @@ The QVM, a deterministic register machine that runs compiled containers, with th
 
 The QCore SDK family, QCore.rs the Rust core, QCore.js published on npm as @quantovainc/qcore, and QCore.py.
 
-The HTTP gateway, an HTTP POST to /v1/<method> with a flat JSON body, and the public testnet faucet that distributes TQTOV.
+The HTTP gateway, an HTTP POST to /v1/<method> with a flat JSON body, and the public developer faucet that distributes TQTOV.
 
-## Phase 1, Testnet Stabilization, current
+## Phase 1, Network Stabilization, current
 
 The focus is stability and correctness, not new features.
 

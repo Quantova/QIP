@@ -287,11 +287,11 @@ A method per path with a flat body was chosen over an enveloped scheme so a call
 
 Wide integers travel as decimal strings and word sized quantities travel as JSON numbers. A balance, a fee, a transfer value, and the supply can exceed a machine word, so carrying them as strings keeps every digit rather than trusting a JSON number to hold them. Heights, nonces, meter limits, and counts fit a word and stay numbers so a client reads them without a parse step.
 
-POST is the only verb because every call changes nothing on its own and yet may carry a body, and folding reads and the one write onto a single verb keeps the surface uniform. The cross origin headers are permissive so a browser wallet can reach a node directly, which suits public read access to a testnet.
+POST is the only verb because every call changes nothing on its own and yet may carry a body, and folding reads and the one write onto a single verb keeps the surface uniform. The cross origin headers are permissive so a browser wallet can reach a node directly, which suits public read access to a public network.
 
 ## Backward Compatibility
 
-There is no earlier gateway surface to remain compatible with. The `/v1/` prefix reserves room for a later revision to live beside this one under a new prefix, so a future change need not break a client written against `/v1/`. Within `/v1/` the intent is that new methods and new reply fields are added and existing fields keep their meaning, so a client that ignores unknown fields keeps working as the surface grows. Quantova is on testnet and the surface is Living, so a method may still be added or a shape refined before it is declared final.
+There is no earlier gateway surface to remain compatible with. The `/v1/` prefix reserves room for a later revision to live beside this one under a new prefix, so a future change need not break a client written against `/v1/`. Within `/v1/` the intent is that new methods and new reply fields are added and existing fields keep their meaning, so a client that ignores unknown fields keeps working as the surface grows. Quantova is on mainnet and the surface is Living, so a method may still be added or a shape refined before it is declared final.
 
 ## Security Considerations
 
@@ -301,7 +301,7 @@ The reference client closes that path by refusing the plaintext transport to any
 
 The server side bounds its own exposure. It caps the request head and the request body, caps the total number of open connections, and caps the connections from a single address, answering an over the cap call with a distinct status rather than absorbing the load. These limits blunt a flood but are not a substitute for network placement, and a public node should still sit behind a tunnel or a reverse proxy that terminates transport security.
 
-Quantova is on testnet and the stack has not been through an external audit. This document records the surface and the guards that are in the code today, not a certified security posture.
+Quantova is on mainnet and the stack has not been through an external audit. This document records the surface and the guards that are in the code today, not a certified security posture.
 
 ## Test Cases and Reference Implementation
 

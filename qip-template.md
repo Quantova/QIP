@@ -17,7 +17,7 @@ A short technical summary of the proposal, around two hundred words.
 
 ## Motivation
 
-Why this change is needed, what problem it solves, and why now. For a post quantum network on testnet, state clearly whether this is required for mainnet or is a post mainnet improvement.
+Why this change is needed, what problem it solves, and why now. For a post quantum network, state clearly whether this is required for mainnet or is a post mainnet improvement.
 
 ## Specification
 
@@ -33,7 +33,7 @@ Describe any incompatibilities and how they are handled. State whether this chan
 
 ## Security Considerations
 
-Discuss security implications. For Quantova, explicitly address post quantum security. State whether the change introduces, removes, or modifies any cryptographic assumption, and whether it touches the randomness path, the committee or finality keys, or account signatures. Do not claim an audited or production posture, because the network is on testnet and at a pre audit stage.
+Discuss security implications. For Quantova, explicitly address post quantum security. State whether the change introduces, removes, or modifies any cryptographic assumption, and whether it touches the randomness path, the committee or finality keys, or account signatures. Do not claim an audited or production posture, because the network is at a pre audit stage.
 
 ## Test Cases and Reference Implementation
 
